@@ -76,3 +76,12 @@ order summary (no new guarantees invented).
 - Pages 30 checked (29 sitemap locs + 404), lastmod 2026-12-17,
   verify.py exit 0, brand scan 0, config expected_products 16, title_max 60.
 - Product images regenerated as unique shield/link SVGs per slug; og-image text updated.
+
+## Top-50 exchange products 2026-12-17 (owner order)
+Added 50 "<Exchange> KYC Link Verification" products (list/tiers in
+~/workspace/cloudflare-new/TOP50_EXCHANGES.txt; tier1 $199-299, tier2 $149-199,
+tier3 $99-149, varied, no adjacent identical) = 66 products total.
+Category /categories/exchange-kyc-links/ lists all 50; home + products index
+updated with counts; sitemap 80 locs lastmod 2026-12-17; verify
+expected_products=66, brand exception for exchange names on this site
+(non-exchange brands still checked). Checked 81 pages: 0 issues.

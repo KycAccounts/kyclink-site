@@ -10,7 +10,7 @@ site:
 content:
   telegram_handle: "@zvccshop1"
   telegram_url: "https://t.me/zvccshop1"
-  expected_products: 16
+  expected_products: 66
   expected_categories: 4
   shared_og_image: "/images/og-image.svg"
   logo_path: "/logo.svg"
@@ -26,12 +26,6 @@ limits:
   min_about_words: 60
 
 brands:
-  - Binance
-  - Coinbase
-  - Kraken
-  - Bybit
-  - OKX
-  - KuCoin
   - PayPal
   - Stripe
   - Wise
