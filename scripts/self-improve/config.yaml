@@ -10,7 +10,7 @@ site:
 content:
   telegram_handle: "@zvccshop1"
   telegram_url: "https://t.me/zvccshop1"
-  expected_products: 8
+  expected_products: 16
   expected_categories: 4
   shared_og_image: "/images/og-image.svg"
   logo_path: "/logo.svg"
@@ -18,7 +18,7 @@ content:
   indexnow_key_file: "454e7a9dcde0bde186dd4e6786be550be1c8ec9937d3e6bfd243cb9001da8ecd.txt"
 
 limits:
-  title_max: 62
+  title_max: 60
   meta_min: 120
   meta_max: 155
   near_dup_token_diff: 2

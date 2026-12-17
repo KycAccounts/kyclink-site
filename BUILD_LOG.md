@@ -59,3 +59,20 @@ Create GitHub repo, push (binaries favicon.ico/apple-touch-icon.png/favicon-512.
 need web upload — push-files is UTF-8 only), Cloudflare zone + NS switch at Spaceship
 Usakyc1 (remove DS first), Worker/Pages custom domains apex+www, live content-depth
 check, GSC property + sitemap submit, IndexNow submit after key file is live.
+
+## Repositioning 2026-12-17 — protected KYC link verification, 16 packages
+Owner clarified: all link sites are a link-verification service for all crypto
+exchanges — client sends their KYC/verification link, we complete verification
+through that link, account stays in client's own login. kyclink angle:
+trust/protected handling, status updates, replacement/retry only as written in
+order summary (no new guarantees invented).
+- Title: "KYCLink — Crypto Exchange KYC Link Verification"; hero:
+  "Send Your KYC Link. We Verify It, Protected."
+- 16 products (8 renamed keeping prices $159/$299/$209/$249/$189/$319/$349/$179
+  + 8 new trust variants $129/$329/$199/$289/$239/$149/$339/$169), 4 renamed
+  categories, blog rewritten (safe-handling-your-kyc-link,
+  status-updates-retry-after-rejection), _redirects from all old
+  product/category/blog slugs.
+- Pages 30 checked (29 sitemap locs + 404), lastmod 2026-12-17,
+  verify.py exit 0, brand scan 0, config expected_products 16, title_max 60.
+- Product images regenerated as unique shield/link SVGs per slug; og-image text updated.
